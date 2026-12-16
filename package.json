@@ -1,0 +1,31 @@
+{
+  "name": "ip-address-tracker-master-2",
+  "version": "1.0.0",
+  "description": "![Design preview for the IP address tracker coding challenge](preview.jpg)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fetch":  "node --env-file=.env src/main.ts" 
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MKarimF9/ip-address-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/MKarimF9/ip-address-tracker/issues"
+  },
+  "homepage": "https://github.com/MKarimF9/ip-address-tracker#readme",
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "leaflet": "^2.0.0-beta.6"
+  }
+}

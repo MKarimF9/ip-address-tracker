@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Frontend Mentor | IP Address Tracker</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css">
+	<script type="module" src="/src/main.ts"></script>
+</head>
+<body>
+
+  <h1 class="text-2xl font-bold">IP Address Tracker</h1>
+
+  
+  <form id="search-form">
+    <label for="search-input">Search for any IP address or domain</label>
+    <input type="text" placeholder="Search for any IP address or domain" id="search-input">
+    <button type="submit" id="search-button">Search</button>
+  </form>
+
+
+  <dl>
+    <dt>IP Address</dt>
+    <dd id="ip-address">...</dd>
+
+    <dt>Location</dt>
+    <dd id="location">...</dd>
+
+    <dt>Timezone</dt>
+    <dd id="timezone">...</dd>
+
+    <dt>ISP</dt>
+    <dd id="isp">...</dd>
+  </dl>
+
+  <div id="map" style="height: 400px"></div>
+
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Mohammed Karim</a>.
+  </footer>
+</body>
+</html>
