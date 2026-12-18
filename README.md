@@ -13,10 +13,8 @@ This is a solution to the [IP address tracker challenge on Frontend Mentor](http
   - [What I learned](#what-i-learned)
   
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
-
 ## Overview
-
+This is IP Address Tracker lets you look up an IP address and the app shows its IP, location, timezone, and ISP in a results card. The map moves to that spot and puts a marker on it. It was built with TypeScript, Tailwind CSS, Vite and Leaflet, and it gets its data from the ipify Geolocation API. 
 ### The challenge
 
 
@@ -29,12 +27,15 @@ This is a solution to the [IP address tracker challenge on Frontend Mentor](http
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Add solution URL here](https://github.com/MKarimF9/ip-address-tracker)
 - Live Site URL: [Add live site URL here](https://ip-address-tracker-al33.netlify.app/)
 
 ## My process
 
 ### Built with
+HTML, Tailwind CSS, TypeScript, Vite, Leaflet and Ipify Geolocation
+
+
 
 ### What I learned
 
