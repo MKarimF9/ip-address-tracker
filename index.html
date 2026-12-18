@@ -5,43 +5,74 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <title>Frontend Mentor | IP Address Tracker</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css">
-	<script type="module" src="/src/main.ts"></script>
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.ts"></script>
 </head>
-<body>
+<body class="flex min-h-screen flex-col font-sans">
 
-  <h1 class="text-2xl font-bold">IP Address Tracker</h1>
+  <header class="hero-bg h-[300px] px-6 pt-6 md:h-[280px] md:pt-7">
+    <h1 class="text-center text-[26px] font-medium text-white md:text-[32px]">IP Address Tracker</h1>
 
-  
-  <form id="search-form">
-    <label for="search-input">Search for any IP address or domain</label>
-    <input type="text" placeholder="Search for any IP address or domain" id="search-input">
-    <button type="submit" id="search-button">Search</button>
-  </form>
+    <form id="search-form" class="mx-auto mt-6 flex h-14 w-full max-w-[555px]">
+      <label for="search-input" class="sr-only">Search for any IP address or domain</label>
+      <input
+        type="text"
+        id="search-input"
+        name="search"
+        autocomplete="off"
+        placeholder="Search for any IP address or domain"
+        class="min-w-0 flex-1 rounded-l-2xl bg-white px-6 text-lg text-gray-950 placeholder:text-gray-400 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-black"
+      >
+      <button
+        type="submit"
+        id="search-button"
+        class="flex w-14 shrink-0 cursor-pointer items-center justify-center rounded-r-2xl bg-black hover:bg-[#3f3f3f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+      >
+        <span class="sr-only">Search</span>
+        <img src="./images/icon-arrow.svg" alt="" width="11" height="14">
+      </button>
+    </form>
 
+    <!-- Results card: overlaps the header and the map, so it sits above the map (z-10) -->
+    <dl
+      aria-live="polite"
+      class="relative z-10 mx-auto mt-6 grid w-full max-w-[555px] gap-4 rounded-2xl bg-white p-6 text-center shadow-lg lg:mt-10 lg:max-w-[1110px] lg:grid-cols-4 lg:gap-0 lg:p-8 lg:text-left"
+    >
+      <div class="lg:border-l lg:border-gray-400/30 lg:px-8 lg:first:border-l-0 lg:first:pl-0">
+        <dt class="text-[10px] font-bold tracking-[0.15em] text-gray-400 uppercase lg:text-xs">IP Address</dt>
+        <dd id="ip-address" class="mt-1 text-xl font-medium text-gray-950 lg:mt-2 lg:text-[26px] lg:leading-tight">...</dd>
+      </div>
 
-  <dl>
-    <dt>IP Address</dt>
-    <dd id="ip-address">...</dd>
+      <div class="lg:border-l lg:border-gray-400/30 lg:px-8">
+        <dt class="text-[10px] font-bold tracking-[0.15em] text-gray-400 uppercase lg:text-xs">Location</dt>
+        <dd id="location" class="mt-1 text-xl font-medium text-gray-950 lg:mt-2 lg:text-[26px] lg:leading-tight">...</dd>
+      </div>
 
-    <dt>Location</dt>
-    <dd id="location">...</dd>
+      <div class="lg:border-l lg:border-gray-400/30 lg:px-8">
+        <dt class="text-[10px] font-bold tracking-[0.15em] text-gray-400 uppercase lg:text-xs">Timezone</dt>
+        <dd id="timezone" class="mt-1 text-xl font-medium text-gray-950 lg:mt-2 lg:text-[26px] lg:leading-tight">...</dd>
+      </div>
 
-    <dt>Timezone</dt>
-    <dd id="timezone">...</dd>
+      <div class="lg:border-l lg:border-gray-400/30 lg:px-8 lg:pr-0">
+        <dt class="text-[10px] font-bold tracking-[0.15em] text-gray-400 uppercase lg:text-xs">ISP</dt>
+        <dd id="isp" class="mt-1 text-xl font-medium text-gray-950 lg:mt-2 lg:text-[26px] lg:leading-tight">...</dd>
+      </div>
+    </dl>
+  </header>
 
-    <dt>ISP</dt>
-    <dd id="isp">...</dd>
-  </dl>
+  <!-- z-0 keeps Leaflet's internal z-indexes below the results card -->
+  <div id="map" class="relative z-0 min-h-[400px] flex-1"></div>
 
-  <div id="map" style="height: 500px"></div>
-
-
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Mohammed Karim</a>.
+  <footer class="py-2 text-center text-[11px] text-gray-950">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" class="text-[hsl(228,45%,44%)] hover:underline focus-visible:underline">Frontend Mentor</a>.
+    Coded by <a href="#" class="text-[hsl(228,45%,44%)] hover:underline focus-visible:underline">Mohammed Karim</a>.
   </footer>
 </body>
 </html>

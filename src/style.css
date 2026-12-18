@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Design tokens from style-guide.md */
+@theme {
+  --font-sans: "Rubik", sans-serif;
+  --color-gray-950: hsl(0, 0%, 17%);
+  --color-gray-400: hsl(0, 0%, 58%);
+}
+
+/* Header background images. Kept as plain CSS so the image paths resolve from this file. */
+.hero-bg {
+  background: url("../images/pattern-bg-mobile.png") center / cover no-repeat;
+}
+
+@media (min-width: 48rem) {
+  .hero-bg {
+    background-image: url("../images/pattern-bg-desktop.png");
+  }
+}
