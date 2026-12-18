@@ -27,13 +27,13 @@ This is IP Address Tracker lets you look up an IP address and the app shows its 
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/MKarimF9/ip-address-tracker)
-- Live Site URL: [Add live site URL here](https://ip-address-tracker-al33.netlify.app/)
+- Solution URL: [https://github.com/MKarimF9/ip-address-tracker](https://github.com/MKarimF9/ip-address-tracker)
+- Live Site URL: [https://ip-address-tracker-al33.netlify.app/](https://ip-address-tracker-al33.netlify.app/)
 
 ## My process
 
 ### Built with
-HTML, Tailwind CSS, TypeScript, Vite, Leaflet and Ipify Geolocation
+HTML, Tailwind CSS, TypeScript, Vite, Leaflet and ipify Geolocation
 
 
 
